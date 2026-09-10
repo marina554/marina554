@@ -20,7 +20,7 @@ Through projects such as Excel automation using pandas, accounting data processi
 ## 📊 Projects
 
 ### 🔹 Kaggle
-- Titanic: Achieved 0.79 accuracy with feature engineering and model tuning  
+- Titanic: Achieved 0.80 accuracy with feature engineering and model tuning  
 - Digit Recognizer: Achieved 0.99 accuracy using a CNN model  
 
 ### 🔹 Automation
